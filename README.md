@@ -40,7 +40,6 @@ Chorus works with any MPRIS-compatible player, but not all players implement MPR
 | VLC | :x:[^1] | :white_check_mark: | |
 | Rufin | :x:[^1] | :white_check_mark: | |
 | Gapless | :x:[^1] | :warning: | |
-| Strawberry | :x:[^1] | ✅ | |
 
 *Missing a player? [Add it](https://github.com/f1nniboy/chorus/edit/main/README.md).*
 
@@ -75,3 +74,15 @@ GSETTINGS_SCHEMA_DIR=data ./chorus
 Chorus is translated on [Weblate](https://hosted.weblate.org/engage/chorus/). Contributions for new or existing languages are welcome.
 
 <a href="https://hosted.weblate.org/engage/chorus/"><img src="https://hosted.weblate.org/widget/chorus/multi-auto.svg" alt="Translation status"></a>
+
+## Flatpak Limitation Solutions
+
+Amberol: In flatseal (or any other method), adding `/home/<user>/.var/app/io.bassi.Amberol/cache/amberol/covers/` to the allowed directories list for chorus will allow it to display album covers.
+
+VLC: In flatseal (or any other method), adding `/home/<user>/.cache/vlc/art/artblob/` to the allowed directories list for chorus will allow it to display album covers.
+
+Rufin: In flatseal (or any other method), adding `/home/<user>/.var/app/app.rufin.rufin/cache/rufin/covers/` to the allowed directories list for chorus will allow it to display album covers.
+
+Gapless: In flatseal (or any other method), adding `/home/<user>/.var/app/com.github.neithern.g4music/cache/` to the allowed directories list for chorus will allow it to display album covers.
+
+Strawberry: In flatseal (or any other method), adding `/tmp` to the allowed directories list for chorus will allow it to display album covers.
