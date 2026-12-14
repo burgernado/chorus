@@ -78,6 +78,10 @@ Chorus is translated on [Weblate](https://hosted.weblate.org/engage/chorus/). Co
 
 ## Flatpak Limitation Solutions
 
+Firefox: In flatseal (or any other method), adding `/home/<user>/.mozilla/firefox/firefox-mpris` to the allowed directories list for chorus will allow it to display album covers.
+
+Chromium: In flatseal (or any other method), adding `/tmp` to the allowed directories list for chorus will allow it to display album covers.
+
 Amberol: In flatseal (or any other method), adding `/home/<user>/.var/app/io.bassi.Amberol/cache/amberol/covers/` to the allowed directories list for chorus will allow it to display album covers.
 
 VLC: In flatseal (or any other method), adding `/home/<user>/.cache/vlc/art/artblob/` to the allowed directories list for chorus will allow it to display album covers.
